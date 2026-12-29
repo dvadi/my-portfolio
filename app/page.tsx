@@ -1,6 +1,6 @@
 import { projects } from './data/projects';
 import ProjectCard from './components/ProjectCard';
-import { Terminal, Database, Cpu, Cloud, Rocket, Shield, BadgeCheck, Cog } from 'lucide-react';
+import { Terminal, Database, Cpu, Cloud, Rocket, Shield, BadgeCheck, Cog, ChartRadar } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -49,7 +49,19 @@ export default function Home() {
         {/* Tech Stack Pills */}
         <div className="flex flex-wrap gap-4 text-sm font-medium text-gray-600">
           <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
+            <BadgeCheck size={18} /> Quality
+          </div>
+          <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
+            <Cog size={18} /> Engineering
+          </div>
+          <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
             <Terminal size={18} /> Python &amp; Bash
+          </div>
+          <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
+            <Rocket size={18} /> Space
+          </div>
+          <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
+            <Shield size={18} /> Defense
           </div>
           <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
             <Cloud size={18} /> AWS &amp; GCP
@@ -61,16 +73,7 @@ export default function Home() {
             <Cpu size={18} /> Semiconductor Mfg
           </div>
           <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
-            <Rocket size={18} /> Space
-          </div>
-          <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
-            <Shield size={18} /> Defense
-          </div>
-          <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
-            <BadgeCheck size={18} /> Quality
-          </div>
-          <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
-            <Cog size={18} /> Engineering
+            <ChartRadar size={18} /> Biotech
           </div>
         </div>
       </section>
