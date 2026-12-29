@@ -14,7 +14,7 @@ export default function Home() {
         </div>
         
         <h1 className="text-5xl sm:text-6xl font-extrabold tracking-tight mb-6">
-          I build full-stack systems that power <span className="text-blue-600">computational chemistry, semiconductor manufacturing, and national security</span>.
+          I build full-stack systems that power <span className="text-blue-600">defense and space tech, semiconductor manufacturing, and national security</span>.
         </h1>
         
         <p className="text-xl text-gray-600 leading-relaxed max-w-2xl mb-10">
@@ -47,7 +47,7 @@ export default function Home() {
         <h2 className="text-3xl font-bold mb-8">About Me</h2>
         <div className="prose prose-lg text-gray-600">
           <p className="mb-6">
-            My journey began in <strong>Chemical Engineering</strong> at the University of New Mexico, but I quickly realized my passion lay at the intersection of quality engineering, regulatory compliance, and data-driven technology. I am passionate about leveraging new technologies and data to turn ideas into reality.
+            My journey began in <strong>Chemical Engineering</strong> at the University of New Mexico, but I quickly realized my interests lay at the intersection of quality engineering, regulatory compliance, and data-driven technology. I am passionate about leveraging new technology and data to turn ideas into reality.
           </p>
           <p className="mb-6">
             Currently, I'm a Supplier Quality Engineer at <strong>AV</strong>, where I lead multiple vendor relationships ensuring our defense and space portfolio has a strong and resilient supply chain.
