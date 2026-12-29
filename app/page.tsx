@@ -1,6 +1,6 @@
 import { projects } from './data/projects';
 import ProjectCard from './components/ProjectCard';
-import { Terminal, Database, Cpu, Cloud } from 'lucide-react';
+import { Terminal, Database, Cpu, Cloud, Rocket, Shield, BadgeCheck, Cog } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -59,6 +59,18 @@ export default function Home() {
           </div>
           <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
             <Cpu size={18} /> Semiconductor Mfg
+          </div>
+          <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
+            <Rocket size={18} /> Space
+          </div>
+          <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
+            <Shield size={18} /> Defense
+          </div>
+          <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
+            <BadgeCheck size={18} /> Quality
+          </div>
+          <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
+            <Cog size={18} /> Engineering
           </div>
         </div>
       </section>
