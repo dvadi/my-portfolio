@@ -1,6 +1,6 @@
 import { projects } from './data/projects';
 import ProjectCard from './components/ProjectCard';
-import { Terminal, Database, Cpu, Cloud, Rocket, Shield, BadgeCheck, Cog, ChartRadar } from 'lucide-react';
+import { Terminal, Database, Cpu, Cloud, Rocket, Shield, BadgeCheck, Cog, Dna } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -73,7 +73,7 @@ export default function Home() {
             <Cpu size={18} /> Semiconductor Mfg
           </div>
           <div className="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-lg">
-            <ChartRadar size={18} /> Biotech
+            <Dna size={18} /> Biotech
           </div>
         </div>
       </section>
