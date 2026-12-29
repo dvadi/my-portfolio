@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://davidbalderas.com"),
+  alternates: { canonical: "/" },
   title: "David Balderas | Engineer, Data & Quality Systems",
   description:
     "Engineering portfolio of David Balderas. Supplier quality, data analytics, cloud automation, and applied AI across defense, national labs, and semiconductors.",
@@ -9,7 +11,7 @@ export const metadata: Metadata = {
     title: "David Balderas | Engineer, Data & Quality Systems",
     description:
       "Supplier quality, data analytics, cloud automation, and applied AI across defense, national labs, and semiconductors.",
-    url: "https://my-portfolio-david-balderas.vercel.app/",
+    url: "https://davidbalderas.com",
     siteName: "David Balderas",
     type: "website",
   },
