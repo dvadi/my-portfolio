@@ -5,6 +5,27 @@ import { Terminal, Database, Cpu, Cloud, Rocket, Shield, BadgeCheck, Cog, Dna } 
 export default function Home() {
   return (
     <main className="min-h-screen bg-white text-gray-900 font-sans">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Person",
+            name: "David Balderas",
+            url: "https://davidbalderas.com",
+            jobTitle: "Supplier Quality Engineer",
+            worksFor: {
+              "@type": "Organization",
+              name: "AeroVironment",
+            },
+            sameAs: [
+              "https://github.com/dvadi",
+              "https://www.linkedin.com/in/davidbalderas1",
+            ],
+          }),
+        }}
+      />
+
       {/* HEADER / NAV */}
       <header className="sticky top-0 z-10 border-b border-gray-100 bg-white/90 backdrop-blur">
         <div className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
