@@ -105,11 +105,11 @@ export default function Home() {
         <div className="max-w-5xl mx-auto px-6 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-600">
           <p>© {new Date().getFullYear()} David Balderas · Rio Rancho, NM</p>
           <div className="flex items-center gap-6 font-medium">
-            <a href="mailto:your-email@example.com" className="hover:text-gray-900 transition-colors">
+            <a href="mailto:dbalderas001@gmail.com" className="hover:text-gray-900 transition-colors">
               Email
             </a>
             <a
-              href="https://www.linkedin.com/in/your-handle"
+              href="https://www.linkedin.com/in/davidbalderas1"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-gray-900 transition-colors"
