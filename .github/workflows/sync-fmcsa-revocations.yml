@@ -1,0 +1,46 @@
+name: Sync FMCSA Monthly Revocations
+
+on:
+  schedule:
+    # Run on the 1st of every month at 14:00 UTC (resets BigQuery Sandbox 60-day TTL and refreshes previous month's data)
+    - cron: "0 14 1 * *"
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "Optional target month (YYYY-MM). Leave blank for previous calendar month."
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Authenticate to Google Cloud (Workload Identity Federation)
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/219101314582/locations/global/workloadIdentityPools/github-actions/providers/my-portfolio
+          service_account: data-updater@truckstop-v3.iam.gserviceaccount.com
+
+      - name: Install BigQuery Python client
+        run: python -m pip install --upgrade pip google-cloud-bigquery
+
+      - name: Fetch FMCSA revocations and load into BigQuery
+        env:
+          SYNC_MONTH: ${{ inputs.month }}
+          GCP_PROJECT: truckstop-v3
+          BQ_DATASET: transport_data
+          BQ_TABLE: revocations
+          BQ_LOCATION: US
+        run: python scripts/sync_fmcsa_revocations.py
