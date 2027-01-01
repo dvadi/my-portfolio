@@ -13,7 +13,7 @@ export const projects = [
     tech: ["Python", "TensorFlow", "Computer Vision", "Streamlit"],
     // Replace these with your actual links once deployed
     demoLink: "https://wafer-defect-demo.streamlit.app/", 
-    repoLink: "https://github.com/dvadi/wafer-demo",
+    repoLink: "https://github.com/dvadi/wafer-defect-demo",
     // You'll want to take a screenshot of your Grad-CAM result for this
     image: "/images/wafer-heatmap-demo.png" 
   },
