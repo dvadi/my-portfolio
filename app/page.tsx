@@ -1,6 +1,9 @@
 import { projects } from './data/projects';
 import ProjectCard from './components/ProjectCard';
+import CopyrightYear from './components/CopyrightYear';
 import { Terminal, Database, Cpu, Cloud, Rocket, Shield, BadgeCheck, Cog, Dna } from 'lucide-react';
+
+export const revalidate = 86400;
 
 export default function Home() {
   return (
@@ -139,7 +142,7 @@ export default function Home() {
       {/* FOOTER / CONTACT */}
       <footer id="contact" className="border-t border-gray-100 bg-gray-50">
         <div className="max-w-5xl mx-auto px-6 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-600">
-          <p>© {new Date().getFullYear()} David Balderas · Rio Rancho, NM</p>
+          <p>© <CopyrightYear fallbackYear={new Date().getFullYear()} /> David Balderas · Rio Rancho, NM</p>
           <div className="flex items-center gap-6 font-medium">
             <a href="mailto:dbalderas001@gmail.com" className="hover:text-gray-900 transition-colors">
               Email
