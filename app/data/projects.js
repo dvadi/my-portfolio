@@ -26,7 +26,7 @@ export const projects = [
   },
   {
     title: "Streamlit Chatbot",
-    description: "A chatbot, deployed on the cloud, using open-source models (Llama, Mixtral,Gemma) hosted by Groq to generate responses to user queries. Published in Streamlit using Github Codespaces, Python, and OpenAI API",
+    description: "A chatbot, deployed on the cloud, using open-source models (Llama, GPT-OSS, Qwen) hosted by Groq to generate responses to user queries. Published in Streamlit using GitHub Codespaces, Python, and OpenAI API.",
     tech: ["Github Codespaces", "Streamlit", "Python", "Open-Source LLMs"],
     link: "https://dvadis-chatbot.streamlit.app/",
     image: "/GroqChatbot.png"
